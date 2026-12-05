@@ -12,47 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Melusa =====
-[1]Melusa      |04:59:33 | 04-12-2026| login OK @melusacatrina | score=4010 rank=1564
-[1]Melusa      |04:59:33 | 04-12-2026| serverTime=2026-12-04T04:59:33.000Z local=2026-12-04T04:59:33.227Z
+[1]Melusa      |12:58:04 | 05-12-2026| login OK @melusacatrina | score=4090 rank=1512
+[1]Melusa      |12:58:04 | 05-12-2026| serverTime=2026-12-05T12:58:04.000Z local=2026-12-05T12:58:04.626Z
 --> [1]Melusa menjalankan: Claim Daily
-[1]Melusa      |04:59:34 | 04-12-2026| daily: OK +10 poin score=4020
---> [1]Melusa menjalankan: Auto All Tasks (7 pending)
-[1]Melusa      |04:59:36 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715270053624128
-[1]Melusa      |04:59:36 | 04-12-2026| delay 10s...
-[1]Melusa      |04:59:48 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715435543255438
-[1]Melusa      |04:59:48 | 04-12-2026| delay 10s...
-[1]Melusa      |04:59:59 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715661883064025
-[1]Melusa      |04:59:59 | 04-12-2026| delay 10s...
-[1]Melusa      |05:00:11 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715387167445928
-[1]Melusa      |05:00:11 | 04-12-2026| delay 10s...
-[1]Melusa      |05:00:23 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715729576678585
-[1]Melusa      |05:00:23 | 04-12-2026| delay 10s...
-[1]Melusa      |05:00:35 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715526573830195
-[1]Melusa      |05:00:35 | 04-12-2026| delay 10s...
-[1]Melusa      |05:00:46 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/melusacatrina/status/2128715556464504196
-[1]Melusa      |05:00:46 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Melusa      |05:00:47 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/melusacatrina/status/2128715747833139420
+[1]Melusa      |12:58:06 | 05-12-2026| daily: OK +10 poin score=4100
+--> [1]Melusa menjalankan: Auto All Tasks (10 pending)
+[1]Melusa      |12:58:08 | 05-12-2026| [1/10] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198082669162123
+[1]Melusa      |12:58:08 | 05-12-2026| delay 10s...
+[1]Melusa      |12:58:19 | 05-12-2026| [2/10] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198377727710846
+[1]Melusa      |12:58:19 | 05-12-2026| delay 10s...
+[1]Melusa      |12:58:31 | 05-12-2026| [3/10] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198401044873380
+[1]Melusa      |12:58:31 | 05-12-2026| delay 10s...
+[1]Melusa      |12:58:42 | 05-12-2026| [4/10] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198349547992048
+[1]Melusa      |12:58:42 | 05-12-2026| delay 10s...
+[1]Melusa      |12:58:54 | 05-12-2026| [5/10] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198380582002376
+[1]Melusa      |12:58:54 | 05-12-2026| delay 10s...
+[1]Melusa      |12:59:05 | 05-12-2026| [6/10] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198247791725797
+[1]Melusa      |12:59:05 | 05-12-2026| delay 10s...
+[1]Melusa      |12:59:17 | 05-12-2026| [7/10] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198465181851305
+[1]Melusa      |12:59:17 | 05-12-2026| delay 10s...
+[1]Melusa      |12:59:28 | 05-12-2026| [8/10] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198567837212188
+[1]Melusa      |12:59:28 | 05-12-2026| delay 10s...
+[1]Melusa      |12:59:40 | 05-12-2026| [9/10] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198728836518935
+[1]Melusa      |12:59:40 | 05-12-2026| delay 10s...
+[1]Melusa      |12:59:51 | 05-12-2026| [10/10] 70790657 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/melusacatrina/status/2129198500878543099
+[1]Melusa      |12:59:51 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Melusa      |12:59:52 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/melusacatrina/status/2129198816793928290
 --> [1]Melusa menjalankan: Watch Anime
-[1]Melusa      |05:00:48 | 04-12-2026| watch: semua video sudah completed
+[1]Melusa      |12:59:53 | 05-12-2026| watch: semua video sudah completed
 --> [1]Melusa menjalankan: Read Article
-[1]Melusa      |05:00:48 | 04-12-2026| news: 37/38 artikel selesai dibaca
-[1]Melusa      |05:00:49 | 04-12-2026| mint eligibility: {"userId":"2010520446018756608","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@melusacatrina","status":"submitted","revision":"a7148a05-c7ef-4534-acc2-e7f05cd8
-[1]Melusa      |05:00:56 | 04-12-2026| news [1/1] oshi-claim-how-to-2026-12: OK completed=38
+[1]Melusa      |12:59:54 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Melusa      |12:59:55 | 05-12-2026| mint eligibility: {"userId":"2010520446018756608","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@melusacatrina","status":"submitted","revision":"a7148a05-c7ef-4534-acc2-e7f05cd8
+[1]Melusa      |12:59:55 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Melusa menjalankan: Quiz Anime
 --> [1]Melusa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Melusa      |05:00:59 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Melusa      |05:01:00 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Melusa      |05:01:00 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Melusa      |05:01:00 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Melusa      |12:59:56 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Melusa      |12:59:56 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Melusa      |12:59:56 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Melusa      |12:59:56 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Melusa menjalankan: Claim Missions
-[1]Melusa      |05:01:00 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Melusa      |05:01:00 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Melusa      |05:01:00 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Melusa      |12:59:57 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Melusa      |12:59:57 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Melusa      |12:59:57 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Melusa menjalankan: Check Eligibility
 
 --- eligibility [1]Melusa ---
-  @melusacatrina | score=4010 rank=1564
-  tasks    [############--------] 11/18
+  @melusacatrina | score=4090 rank=1512
+  tasks    [#######-------------] 5/15
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -63,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Melusa menjalankan: Read Manga
-[1]Melusa      |05:01:02 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Melusa      |12:59:59 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Melusa menjalankan: Get Gift
-[1]Melusa      |05:01:05 | 04-12-2026| gift: 3/12 belum diterima
-[1]Melusa      |05:01:05 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melusa      |05:01:08 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melusa      |05:01:10 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melusa      |13:00:00 | 05-12-2026| gift: 3/12 belum diterima
+[1]Melusa      |13:00:01 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melusa      |13:00:03 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melusa      |13:00:06 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Melusa menjalankan: Setup Profile
-[1]Melusa      |05:01:13 | 04-12-2026| profile: bio="https://x.com/melusacatrina" fav=amato rewardAt=1791695057
-[1]Melusa      |05:01:13 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Melusa      |13:00:08 | 05-12-2026| profile: bio="https://x.com/melusacatrina" fav=amato rewardAt=1791695057
+[1]Melusa      |13:00:08 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Melusa menjalankan: Bind Wallet
-[1]Melusa      |05:01:14 | 04-12-2026| wallet: sudah terikat 6dLNc8tKJs... (solana)
+[1]Melusa      |13:00:09 | 05-12-2026| wallet: sudah terikat 6dLNc8tKJs... (solana)
 
 == RINGKASAN ==
-- Melusa: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 1 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Melusa: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
