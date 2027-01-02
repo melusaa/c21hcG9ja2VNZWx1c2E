@@ -12,39 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Melusa =====
-[1]Melusa      |13:27:42 | 01-01-2027| login OK @melusacatrina | score=5250 rank=768
-[1]Melusa      |13:27:42 | 01-01-2027| serverTime=2027-01-01T13:27:42.000Z local=2027-01-01T13:27:42.603Z
+[1]Melusa      |11:59:21 | 02-01-2027| login OK @melusacatrina | score=5290 rank=755
+[1]Melusa      |11:59:21 | 02-01-2027| serverTime=2027-01-02T11:59:21.000Z local=2027-01-02T11:59:21.705Z
 --> [1]Melusa menjalankan: Claim Daily
-[1]Melusa      |13:27:43 | 01-01-2027| daily: OK +10 poin score=5260
---> [1]Melusa menjalankan: Auto All Tasks (3 pending)
-[1]Melusa      |13:27:44 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/melusacatrina/status/2138989928644486077
-[1]Melusa      |13:27:44 | 01-01-2027| delay 10s...
-[1]Melusa      |13:27:56 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/melusacatrina/status/2138990277780736519
-[1]Melusa      |13:27:56 | 01-01-2027| delay 10s...
-[1]Melusa      |13:28:07 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/melusacatrina/status/2138990240315876370
-[1]Melusa      |13:28:07 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Melusa      |13:28:08 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/melusacatrina/status/2138990392561968725
+[1]Melusa      |11:59:23 | 02-01-2027| daily: OK +10 poin score=5300
+--> [1]Melusa menjalankan: Auto All Tasks (5 pending)
+[1]Melusa      |11:59:24 | 02-01-2027| [1/5] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/melusacatrina/status/2139330151431862676
+[1]Melusa      |11:59:24 | 02-01-2027| delay 10s...
+[1]Melusa      |11:59:36 | 02-01-2027| [2/5] 0df2465c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/melusacatrina/status/2139330413226737590
+[1]Melusa      |11:59:36 | 02-01-2027| delay 10s...
+[1]Melusa      |11:59:48 | 02-01-2027| [3/5] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/melusacatrina/status/2139330538382522218
+[1]Melusa      |11:59:48 | 02-01-2027| delay 10s...
+[1]Melusa      |11:59:59 | 02-01-2027| [4/5] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/melusacatrina/status/2139330565463716607
+[1]Melusa      |11:59:59 | 02-01-2027| delay 10s...
+[1]Melusa      |12:00:12 | 02-01-2027| [5/5] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/melusacatrina/status/2139330584978533926
+[1]Melusa      |12:00:12 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Melusa      |12:00:13 | 02-01-2027| [1/1] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139314048231772 | proof=https://x.com/melusacatrina/status/2139330293082908154
 --> [1]Melusa menjalankan: Watch Anime
-[1]Melusa      |13:28:08 | 01-01-2027| watch: semua video sudah completed
+[1]Melusa      |12:00:13 | 02-01-2027| watch: semua video sudah completed
 --> [1]Melusa menjalankan: Read Article
-[1]Melusa      |13:28:09 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Melusa      |13:28:09 | 01-01-2027| mint eligibility: {"userId":"2010520446018756608","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@melusacatrina","status":"submitted","revision":"a7148a05-c7ef-4534-acc2-e7f05cd8
-[1]Melusa      |13:28:09 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Melusa      |12:00:13 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Melusa      |12:00:14 | 02-01-2027| mint eligibility: {"userId":"2010520446018756608","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@melusacatrina","status":"submitted","revision":"a7148a05-c7ef-4534-acc2-e7f05cd8
+[1]Melusa      |12:00:14 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Melusa menjalankan: Quiz Anime
 --> [1]Melusa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Melusa      |13:28:10 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Melusa      |13:28:10 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Melusa      |13:28:10 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Melusa      |13:28:10 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Melusa      |12:00:16 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Melusa      |12:00:16 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Melusa      |12:00:16 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Melusa      |12:00:16 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Melusa menjalankan: Claim Missions
-[1]Melusa      |13:28:11 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Melusa      |13:28:11 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Melusa      |13:28:11 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Melusa      |12:00:16 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Melusa      |12:00:16 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Melusa      |12:00:16 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Melusa menjalankan: Check Eligibility
 
 --- eligibility [1]Melusa ---
-  @melusacatrina | score=5250 rank=768
-  tasks    [###########---------] 4/7
+  @melusacatrina | score=5290 rank=755
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Melusa menjalankan: Read Manga
-[1]Melusa      |13:28:12 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Melusa      |12:00:25 | 02-01-2027| manga ERROR: manga-history http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Melusa menjalankan: Get Gift
-[1]Melusa      |13:28:14 | 01-01-2027| gift: 3/12 belum diterima
-[1]Melusa      |13:28:14 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melusa      |13:28:17 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Melusa      |13:28:19 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melusa      |12:00:27 | 02-01-2027| gift: 3/12 belum diterima
+[1]Melusa      |12:00:28 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melusa      |12:00:30 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Melusa      |12:00:33 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Melusa menjalankan: Setup Profile
-[1]Melusa      |13:28:22 | 01-01-2027| profile: bio="https://x.com/melusacatrina" fav=amato rewardAt=1791695057
-[1]Melusa      |13:28:22 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Melusa      |12:00:36 | 02-01-2027| profile: bio="https://x.com/melusacatrina" fav=amato rewardAt=1791695057
+[1]Melusa      |12:00:36 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Melusa menjalankan: Bind Wallet
-[1]Melusa      |13:28:22 | 01-01-2027| wallet: sudah terikat 6dLNc8tKJs... (solana)
+[1]Melusa      |12:00:36 | 02-01-2027| wallet: sudah terikat 6dLNc8tKJs... (solana)
 
 == RINGKASAN ==
-- Melusa: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Melusa: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/0 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
